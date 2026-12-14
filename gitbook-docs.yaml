@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Cliffle Unlimited Open Data & Strategy Handbook
+  structure:
+    - type: space
+      key: cliffle-handbook
+      title: Cliffle Handbook
+      path: handbook
+      default: true
+      content:
+        directory: ./docs
