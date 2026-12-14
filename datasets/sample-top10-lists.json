@@ -1,0 +1,974 @@
+{
+  "dataset": "cliffle-top10-open-datasets-sample",
+  "version": "2026-12-13",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Adapted from English Wikipedia tables under CC BY-SA 4.0 for Cliffle Unlimited (https://cliffleunlimited.com/).",
+  "count": 8,
+  "lists": [
+    {
+      "id": "geo-001",
+      "category": "geography",
+      "title": "Most Populous Countries in the World",
+      "prompt": "Name a country by its UN population estimate on July 1, 2023. The largest ranks first.",
+      "metric_label": "Population · July 2023",
+      "difficulty": "easy",
+      "items": [
+        {
+          "rank": 1,
+          "name": "India",
+          "aliases": [
+            "Republic of India",
+            "Bharat"
+          ],
+          "value": "1,438,069,596 people"
+        },
+        {
+          "rank": 2,
+          "name": "China",
+          "aliases": [
+            "PRC",
+            "People's Republic of China"
+          ],
+          "value": "1,422,584,933 people"
+        },
+        {
+          "rank": 3,
+          "name": "United States",
+          "aliases": [
+            "US",
+            "USA",
+            "United States of America",
+            "America",
+            "U.S.A."
+          ],
+          "value": "343,477,335 people"
+        },
+        {
+          "rank": 4,
+          "name": "Indonesia",
+          "aliases": [
+            "Republic of Indonesia"
+          ],
+          "value": "281,190,067 people"
+        },
+        {
+          "rank": 5,
+          "name": "Pakistan",
+          "aliases": [
+            "Islamic Republic of Pakistan"
+          ],
+          "value": "247,504,495 people"
+        },
+        {
+          "rank": 6,
+          "name": "Nigeria",
+          "aliases": [
+            "Federal Republic of Nigeria"
+          ],
+          "value": "227,882,945 people"
+        },
+        {
+          "rank": 7,
+          "name": "Brazil",
+          "aliases": [
+            "Brasil",
+            "Federative Republic of Brazil"
+          ],
+          "value": "211,140,729 people"
+        },
+        {
+          "rank": 8,
+          "name": "Bangladesh",
+          "aliases": [
+            "People's Republic of Bangladesh"
+          ],
+          "value": "171,466,990 people"
+        },
+        {
+          "rank": 9,
+          "name": "Russia",
+          "aliases": [
+            "Russian Federation"
+          ],
+          "value": "145,440,500 people"
+        },
+        {
+          "rank": 10,
+          "name": "Mexico",
+          "aliases": [
+            "United Mexican States",
+            "México"
+          ],
+          "value": "129,739,759 people"
+        }
+      ],
+      "near_misses": [
+        {
+          "rank": 11,
+          "name": "Ethiopia",
+          "aliases": [],
+          "value": "128,691,692 people"
+        },
+        {
+          "rank": 12,
+          "name": "Japan",
+          "aliases": [
+            "Nippon",
+            "Nihon"
+          ],
+          "value": "124,370,947 people"
+        }
+      ],
+      "source_name": "Wikipedia contributors — List of countries and dependencies by population (United Nations)",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_(United_Nations)",
+      "license": "CC BY-SA 4.0",
+      "verified_date": "2026-12-13",
+      "source_revision": 1384858560
+    },
+    {
+      "id": "geo-006",
+      "category": "geography",
+      "title": "Largest Countries by Land Area",
+      "prompt": "Rank countries by land alone. Exclude inland water, Antarctica and dependencies such as Greenland.",
+      "metric_label": "Land area",
+      "difficulty": "easy",
+      "items": [
+        {
+          "rank": 1,
+          "name": "Russia",
+          "aliases": [
+            "Russian Federation"
+          ],
+          "value": "16,376,870 km²"
+        },
+        {
+          "rank": 2,
+          "name": "China",
+          "aliases": [
+            "PRC",
+            "People's Republic of China"
+          ],
+          "value": "9,326,410 km²"
+        },
+        {
+          "rank": 3,
+          "name": "United States",
+          "aliases": [
+            "US",
+            "USA",
+            "United States of America",
+            "America",
+            "U.S.A."
+          ],
+          "value": "9,147,593 km²"
+        },
+        {
+          "rank": 4,
+          "name": "Canada",
+          "aliases": [
+            "CA"
+          ],
+          "value": "9,093,507 km²"
+        },
+        {
+          "rank": 5,
+          "name": "Brazil",
+          "aliases": [
+            "Brasil",
+            "Federative Republic of Brazil"
+          ],
+          "value": "8,460,415 km²"
+        },
+        {
+          "rank": 6,
+          "name": "Australia",
+          "aliases": [
+            "Commonwealth of Australia"
+          ],
+          "value": "7,682,300 km²"
+        },
+        {
+          "rank": 7,
+          "name": "India",
+          "aliases": [
+            "Republic of India",
+            "Bharat"
+          ],
+          "value": "2,973,190 km²"
+        },
+        {
+          "rank": 8,
+          "name": "Argentina",
+          "aliases": [
+            "Argentine Republic"
+          ],
+          "value": "2,736,690 km²"
+        },
+        {
+          "rank": 9,
+          "name": "Kazakhstan",
+          "aliases": [
+            "Republic of Kazakhstan"
+          ],
+          "value": "2,699,700 km²"
+        },
+        {
+          "rank": 10,
+          "name": "Algeria",
+          "aliases": [
+            "People's Democratic Republic of Algeria"
+          ],
+          "value": "2,381,741 km²"
+        }
+      ],
+      "near_misses": [
+        {
+          "rank": 11,
+          "name": "DR Congo",
+          "aliases": [
+            "DRC",
+            "Democratic Republic of the Congo",
+            "Congo Kinshasa",
+            "Democratic Republic of Congo",
+            "DR of Congo",
+            "Zaire"
+          ],
+          "value": "2,267,048 km²"
+        },
+        {
+          "rank": 12,
+          "name": "Saudi Arabia",
+          "aliases": [
+            "KSA",
+            "Kingdom of Saudi Arabia"
+          ],
+          "value": "2,149,690 km²"
+        }
+      ],
+      "source_name": "Wikipedia contributors — List of countries and dependencies by area",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area",
+      "license": "CC BY-SA 4.0",
+      "verified_date": "2026-12-13",
+      "source_revision": 1385907350
+    },
+    {
+      "id": "geo-010",
+      "category": "geography",
+      "title": "Largest U.S. States by Area",
+      "prompt": "Count land and water across all 50 states. Start with the largest total area.",
+      "metric_label": "Total area",
+      "difficulty": "easy",
+      "items": [
+        {
+          "rank": 1,
+          "name": "Alaska",
+          "aliases": [
+            "AK",
+            "Alaska State",
+            "State of Alaska"
+          ],
+          "value": "1,723,337 km²"
+        },
+        {
+          "rank": 2,
+          "name": "Texas",
+          "aliases": [
+            "TX",
+            "Texas State",
+            "State of Texas"
+          ],
+          "value": "695,662 km²"
+        },
+        {
+          "rank": 3,
+          "name": "California",
+          "aliases": [
+            "CA",
+            "California State",
+            "State of California"
+          ],
+          "value": "423,967 km²"
+        },
+        {
+          "rank": 4,
+          "name": "Montana",
+          "aliases": [
+            "MT",
+            "Montana State",
+            "State of Montana"
+          ],
+          "value": "380,831 km²"
+        },
+        {
+          "rank": 5,
+          "name": "New Mexico",
+          "aliases": [
+            "NM",
+            "New Mexico State",
+            "State of New Mexico"
+          ],
+          "value": "314,917 km²"
+        },
+        {
+          "rank": 6,
+          "name": "Arizona",
+          "aliases": [
+            "AZ",
+            "Arizona State",
+            "State of Arizona"
+          ],
+          "value": "295,234 km²"
+        },
+        {
+          "rank": 7,
+          "name": "Nevada",
+          "aliases": [
+            "NV",
+            "Nevada State",
+            "State of Nevada"
+          ],
+          "value": "286,382 km²"
+        },
+        {
+          "rank": 8,
+          "name": "Colorado",
+          "aliases": [
+            "CO",
+            "Colorado State",
+            "State of Colorado"
+          ],
+          "value": "269,601 km²"
+        },
+        {
+          "rank": 9,
+          "name": "Oregon",
+          "aliases": [
+            "OR",
+            "Oregon State",
+            "State of Oregon"
+          ],
+          "value": "254,799 km²"
+        },
+        {
+          "rank": 10,
+          "name": "Wyoming",
+          "aliases": [
+            "WY",
+            "Wyoming State",
+            "State of Wyoming"
+          ],
+          "value": "253,335 km²"
+        }
+      ],
+      "near_misses": [
+        {
+          "rank": 11,
+          "name": "Michigan",
+          "aliases": [
+            "MI",
+            "Michigan State",
+            "State of Michigan"
+          ],
+          "value": "250,487 km²"
+        },
+        {
+          "rank": 12,
+          "name": "Minnesota",
+          "aliases": [
+            "MN",
+            "Minnesota State",
+            "State of Minnesota"
+          ],
+          "value": "225,163 km²"
+        }
+      ],
+      "source_name": "Wikipedia contributors — List of U.S. states and territories by area",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_area",
+      "license": "CC BY-SA 4.0",
+      "verified_date": "2026-12-13",
+      "source_revision": 1388958981
+    },
+    {
+      "id": "geo-011",
+      "category": "geography",
+      "title": "Most Populous U.S. States",
+      "prompt": "Use the April 2020 census for the 50 states only. Rank the largest population first.",
+      "metric_label": "2020 census",
+      "difficulty": "easy",
+      "items": [
+        {
+          "rank": 1,
+          "name": "California",
+          "aliases": [
+            "CA",
+            "California State",
+            "State of California"
+          ],
+          "value": "39,538,223 people"
+        },
+        {
+          "rank": 2,
+          "name": "Texas",
+          "aliases": [
+            "TX",
+            "Texas State",
+            "State of Texas"
+          ],
+          "value": "29,145,505 people"
+        },
+        {
+          "rank": 3,
+          "name": "Florida",
+          "aliases": [
+            "FL",
+            "Florida State",
+            "State of Florida"
+          ],
+          "value": "21,538,187 people"
+        },
+        {
+          "rank": 4,
+          "name": "New York",
+          "aliases": [
+            "NY",
+            "New York State",
+            "State of New York"
+          ],
+          "value": "20,201,249 people"
+        },
+        {
+          "rank": 5,
+          "name": "Pennsylvania",
+          "aliases": [
+            "PA",
+            "Pennsylvania State",
+            "State of Pennsylvania"
+          ],
+          "value": "13,002,700 people"
+        },
+        {
+          "rank": 6,
+          "name": "Illinois",
+          "aliases": [
+            "IL",
+            "Illinois State",
+            "State of Illinois"
+          ],
+          "value": "12,812,508 people"
+        },
+        {
+          "rank": 7,
+          "name": "Ohio",
+          "aliases": [
+            "OH",
+            "Ohio State",
+            "State of Ohio"
+          ],
+          "value": "11,799,448 people"
+        },
+        {
+          "rank": 8,
+          "name": "Georgia",
+          "aliases": [
+            "GA",
+            "Georgia State",
+            "State of Georgia"
+          ],
+          "value": "10,711,908 people"
+        },
+        {
+          "rank": 9,
+          "name": "North Carolina",
+          "aliases": [
+            "NC",
+            "North Carolina State",
+            "State of North Carolina"
+          ],
+          "value": "10,439,388 people"
+        },
+        {
+          "rank": 10,
+          "name": "Michigan",
+          "aliases": [
+            "MI",
+            "Michigan State",
+            "State of Michigan"
+          ],
+          "value": "10,077,331 people"
+        }
+      ],
+      "near_misses": [
+        {
+          "rank": 11,
+          "name": "New Jersey",
+          "aliases": [
+            "NJ",
+            "New Jersey State",
+            "State of New Jersey"
+          ],
+          "value": "9,288,994 people"
+        },
+        {
+          "rank": 12,
+          "name": "Virginia",
+          "aliases": [
+            "VA",
+            "Virginia State",
+            "State of Virginia"
+          ],
+          "value": "8,631,393 people"
+        }
+      ],
+      "source_name": "Wikipedia contributors — List of U.S. states and territories by population",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_population",
+      "license": "CC BY-SA 4.0",
+      "verified_date": "2026-12-13",
+      "source_revision": 1390468271
+    },
+    {
+      "id": "sci-001",
+      "category": "science",
+      "title": "Elements with the Lowest Atomic Numbers",
+      "prompt": "Begin at the start of the periodic table. Type an element name or its symbol.",
+      "metric_label": "Atomic number",
+      "difficulty": "easy",
+      "items": [
+        {
+          "rank": 1,
+          "name": "Hydrogen",
+          "aliases": [
+            "H"
+          ],
+          "value": "Z = 1"
+        },
+        {
+          "rank": 2,
+          "name": "Helium",
+          "aliases": [
+            "He"
+          ],
+          "value": "Z = 2"
+        },
+        {
+          "rank": 3,
+          "name": "Lithium",
+          "aliases": [
+            "Li"
+          ],
+          "value": "Z = 3"
+        },
+        {
+          "rank": 4,
+          "name": "Beryllium",
+          "aliases": [
+            "Be"
+          ],
+          "value": "Z = 4"
+        },
+        {
+          "rank": 5,
+          "name": "Boron",
+          "aliases": [
+            "B"
+          ],
+          "value": "Z = 5"
+        },
+        {
+          "rank": 6,
+          "name": "Carbon",
+          "aliases": [
+            "C"
+          ],
+          "value": "Z = 6"
+        },
+        {
+          "rank": 7,
+          "name": "Nitrogen",
+          "aliases": [
+            "N"
+          ],
+          "value": "Z = 7"
+        },
+        {
+          "rank": 8,
+          "name": "Oxygen",
+          "aliases": [
+            "O"
+          ],
+          "value": "Z = 8"
+        },
+        {
+          "rank": 9,
+          "name": "Fluorine",
+          "aliases": [
+            "F"
+          ],
+          "value": "Z = 9"
+        },
+        {
+          "rank": 10,
+          "name": "Neon",
+          "aliases": [
+            "Ne"
+          ],
+          "value": "Z = 10"
+        }
+      ],
+      "near_misses": [
+        {
+          "rank": 11,
+          "name": "Sodium",
+          "aliases": [
+            "Na",
+            "Natrium"
+          ],
+          "value": "Z = 11"
+        },
+        {
+          "rank": 12,
+          "name": "Magnesium",
+          "aliases": [
+            "Mg"
+          ],
+          "value": "Z = 12"
+        }
+      ],
+      "source_name": "Wikipedia contributors — List of chemical elements",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_chemical_elements",
+      "license": "CC BY-SA 4.0",
+      "verified_date": "2026-12-13",
+      "source_revision": 1384916014
+    },
+    {
+      "id": "sci-003",
+      "category": "science",
+      "title": "Densest Elements from Hydrogen to Uranium",
+      "prompt": "Use the density column for atomic numbers 1–92. Rank the largest numeric value first. Symbols are accepted.",
+      "metric_label": "Density",
+      "difficulty": "hard",
+      "items": [
+        {
+          "rank": 1,
+          "name": "Osmium",
+          "aliases": [
+            "Os"
+          ],
+          "value": "22.59 g/cm³"
+        },
+        {
+          "rank": 2,
+          "name": "Iridium",
+          "aliases": [
+            "Ir"
+          ],
+          "value": "22.56 g/cm³"
+        },
+        {
+          "rank": 3,
+          "name": "Platinum",
+          "aliases": [
+            "Pt"
+          ],
+          "value": "21.45 g/cm³"
+        },
+        {
+          "rank": 4,
+          "name": "Rhenium",
+          "aliases": [
+            "Re"
+          ],
+          "value": "21.02 g/cm³"
+        },
+        {
+          "rank": 5,
+          "name": "Gold",
+          "aliases": [
+            "Au"
+          ],
+          "value": "19.3 g/cm³"
+        },
+        {
+          "rank": 6,
+          "name": "Tungsten",
+          "aliases": [
+            "W",
+            "Wolfram"
+          ],
+          "value": "19.25 g/cm³"
+        },
+        {
+          "rank": 7,
+          "name": "Uranium",
+          "aliases": [
+            "U"
+          ],
+          "value": "19.1 g/cm³"
+        },
+        {
+          "rank": 8,
+          "name": "Tantalum",
+          "aliases": [
+            "Ta"
+          ],
+          "value": "16.69 g/cm³"
+        },
+        {
+          "rank": 9,
+          "name": "Protactinium",
+          "aliases": [
+            "Pa"
+          ],
+          "value": "15.37 g/cm³"
+        },
+        {
+          "rank": 10,
+          "name": "Mercury",
+          "aliases": [
+            "Hg",
+            "Quicksilver"
+          ],
+          "value": "13.534 g/cm³"
+        }
+      ],
+      "near_misses": [
+        {
+          "rank": 11,
+          "name": "Hafnium",
+          "aliases": [
+            "Hf"
+          ],
+          "value": "13.31 g/cm³"
+        },
+        {
+          "rank": 12,
+          "name": "Ruthenium",
+          "aliases": [
+            "Ru"
+          ],
+          "value": "12.45 g/cm³"
+        }
+      ],
+      "source_name": "Wikipedia contributors — List of chemical elements",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_chemical_elements",
+      "license": "CC BY-SA 4.0",
+      "verified_date": "2026-12-13",
+      "source_revision": 1384916014
+    },
+    {
+      "id": "sci-006",
+      "category": "science",
+      "title": "Most Abundant Elements in Earth's Crust",
+      "prompt": "Rank elements by estimated parts per million by mass in the crust. Type an element name or its symbol.",
+      "metric_label": "Crust abundance",
+      "difficulty": "medium",
+      "items": [
+        {
+          "rank": 1,
+          "name": "Oxygen",
+          "aliases": [
+            "O"
+          ],
+          "value": "461,000 ppm"
+        },
+        {
+          "rank": 2,
+          "name": "Silicon",
+          "aliases": [
+            "Si"
+          ],
+          "value": "282,000 ppm"
+        },
+        {
+          "rank": 3,
+          "name": "Aluminium",
+          "aliases": [
+            "Al",
+            "Aluminum"
+          ],
+          "value": "82,300 ppm"
+        },
+        {
+          "rank": 4,
+          "name": "Iron",
+          "aliases": [
+            "Fe"
+          ],
+          "value": "56,300 ppm"
+        },
+        {
+          "rank": 5,
+          "name": "Calcium",
+          "aliases": [
+            "Ca"
+          ],
+          "value": "41,500 ppm"
+        },
+        {
+          "rank": 6,
+          "name": "Sodium",
+          "aliases": [
+            "Na"
+          ],
+          "value": "23,600 ppm"
+        },
+        {
+          "rank": 7,
+          "name": "Magnesium",
+          "aliases": [
+            "Mg"
+          ],
+          "value": "23,300 ppm"
+        },
+        {
+          "rank": 8,
+          "name": "Potassium",
+          "aliases": [
+            "K"
+          ],
+          "value": "20,900 ppm"
+        },
+        {
+          "rank": 9,
+          "name": "Titanium",
+          "aliases": [
+            "Ti"
+          ],
+          "value": "5,650 ppm"
+        },
+        {
+          "rank": 10,
+          "name": "Hydrogen",
+          "aliases": [
+            "H"
+          ],
+          "value": "1,400 ppm"
+        }
+      ],
+      "near_misses": [
+        {
+          "rank": 11,
+          "name": "Phosphorus",
+          "aliases": [
+            "P"
+          ],
+          "value": "1,050 ppm"
+        },
+        {
+          "rank": 12,
+          "name": "Manganese",
+          "aliases": [
+            "Mn"
+          ],
+          "value": "950 ppm"
+        }
+      ],
+      "source_name": "Wikipedia contributors — Abundance of elements in Earth's crust",
+      "source_url": "https://en.wikipedia.org/wiki/Abundance_of_elements_in_Earth%27s_crust",
+      "license": "CC BY-SA 4.0",
+      "verified_date": "2026-12-13",
+      "source_revision": 1389721172
+    },
+    {
+      "id": "sci-007",
+      "category": "science",
+      "title": "Largest Solar System Bodies by Radius",
+      "prompt": "Include the Sun, planets and moons. Use each body’s mean radius without its rings.",
+      "metric_label": "Mean radius",
+      "difficulty": "easy",
+      "items": [
+        {
+          "rank": 1,
+          "name": "Sun",
+          "aliases": [
+            "Sol"
+          ],
+          "value": "695700 km"
+        },
+        {
+          "rank": 2,
+          "name": "Jupiter",
+          "aliases": [
+            "Jove"
+          ],
+          "value": "69886 km"
+        },
+        {
+          "rank": 3,
+          "name": "Saturn",
+          "aliases": [],
+          "value": "58232 km"
+        },
+        {
+          "rank": 4,
+          "name": "Uranus",
+          "aliases": [],
+          "value": "25362 km"
+        },
+        {
+          "rank": 5,
+          "name": "Neptune",
+          "aliases": [],
+          "value": "24622 km"
+        },
+        {
+          "rank": 6,
+          "name": "Earth",
+          "aliases": [
+            "Terra",
+            "Earth Planet"
+          ],
+          "value": "6371.0084 km"
+        },
+        {
+          "rank": 7,
+          "name": "Venus",
+          "aliases": [],
+          "value": "6051.8 km"
+        },
+        {
+          "rank": 8,
+          "name": "Mars",
+          "aliases": [],
+          "value": "3389.5 km"
+        },
+        {
+          "rank": 9,
+          "name": "Ganymede",
+          "aliases": [
+            "Jupiter III"
+          ],
+          "value": "2632.27 km"
+        },
+        {
+          "rank": 10,
+          "name": "Titan",
+          "aliases": [
+            "Saturn VI"
+          ],
+          "value": "2574.765 km"
+        }
+      ],
+      "near_misses": [
+        {
+          "rank": 11,
+          "name": "Mercury",
+          "aliases": [],
+          "value": "2439.4 km"
+        },
+        {
+          "rank": 12,
+          "name": "Callisto",
+          "aliases": [
+            "Jupiter IV"
+          ],
+          "value": "2410.3 km"
+        }
+      ],
+      "source_name": "Wikipedia contributors — List of Solar System objects by size",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_Solar_System_objects_by_size",
+      "license": "CC BY-SA 4.0",
+      "verified_date": "2026-12-13",
+      "source_revision": 1391298959
+    }
+  ]
+}
